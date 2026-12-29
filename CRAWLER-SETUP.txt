@@ -1,0 +1,24 @@
+Ruri Tools: Google AdSense / Google Search crawler readiness
+
+- Original source is retained; added index,follow metadata and canonical links to all 16 HTML pages.
+- sitemap.xml lists all 16 HTML pages with absolute URLs under https://ruritools.github.io/webtools/.
+- robots.txt contains allow rules and a sitemap reference.
+
+IMPORTANT GitHub Pages project-site limitation:
+The file at https://ruritools.github.io/webtools/robots.txt is NOT the host-level robots.txt.
+The crawler checks https://ruritools.github.io/robots.txt instead. A repository named
+ruritools.github.io or a custom domain is needed to manage the effective host-level robots.txt.
+By default Google crawlers are allowed unless host-level rules disallow them.
+
+To publish: upload ZIP contents (not the webtools-main enclosing directory) to the webtools repository root.
+Verify: https://ruritools.github.io/webtools/sitemap.xml
+Then submit sitemap.xml in Google Search Console under the URL-prefix property
+https://ruritools.github.io/webtools/.
+
+The included ads.txt belongs to the uploaded source; publisher ID was NOT verified.
+At https://ruritools.github.io/webtools/ads.txt it is NOT the host-root ads.txt
+required for AdSense. Effective location would be https://ruritools.github.io/ads.txt.
+Use a custom domain or host-root control if ads.txt verification is required.
+
+No AdSense verification script or ad unit was added: use your actual AdSense account code.
+Crawler permission does not guarantee a crawl, indexing, AdSense ownership approval or ad serving.

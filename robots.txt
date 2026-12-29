@@ -1,0 +1,13 @@
+# Advisory file for the /webtools/ project directory.
+# IMPORTANT: GitHub Pages host-level robots.txt is at
+# https://ruritools.github.io/robots.txt and is not controlled here.
+User-agent: *
+Allow: /webtools/
+
+User-agent: Mediapartners-Google
+Allow: /webtools/
+
+User-agent: Google-Display-Ads-Bot
+Allow: /webtools/
+
+Sitemap: https://ruritools.github.io/webtools/sitemap.xml
