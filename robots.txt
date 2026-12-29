@@ -2,12 +2,12 @@
 # IMPORTANT: GitHub Pages host-level robots.txt is at
 # https://ruritools.github.io/robots.txt and is not controlled here.
 User-agent: *
-Allow: /webtools/
+Allow: /
 
 User-agent: Mediapartners-Google
-Allow: /webtools/
+Allow: /
 
 User-agent: Google-Display-Ads-Bot
-Allow: /webtools/
+Allow: /
 
-Sitemap: https://ruritools.github.io/webtools/sitemap.xml
+Sitemap: https://ruritools.github.io/sitemap.xml
