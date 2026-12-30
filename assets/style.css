@@ -16,3 +16,16 @@ button.danger{background:#92394a;border-color:#c56c80}button.secondary{backgroun
 .light-theme #sidebar a{color:#e9f2ff}
 .light-theme .input-error{color:#84213b}
 #result,#results,.result-grid{font-family:Arial,"Noto Sans", "Noto Sans JP",sans-serif;font-variant-numeric:tabular-nums}
+/* 言語切り替え・テーマ切り替えを左寄せ */
+header {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* 広告と操作ボタンの距離を確保 */
+header {
+  margin-bottom: 20px;
+}
